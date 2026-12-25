@@ -86,8 +86,4 @@ Git • GitHub • Postman • Figma • WordPress • Selenium • Canva
 - API Security
 - UI/UX Design
 
----
 
-# 📫 Connect With Me
-
-[LinkedIn](https://www.linkedin.com/in/khouloud-guellati-535288267/?locale=en)
